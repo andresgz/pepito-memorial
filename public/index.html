@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>En Memoria de Pepito</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #fef8e8 0%, #fdf4d7 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #e8f44d 0%, #d4e03f 100%);
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '✨';
+            position: absolute;
+            font-size: 60px;
+            opacity: 0.2;
+            top: 20px;
+            left: 40px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .header::after {
+            content: '✨';
+            position: absolute;
+            font-size: 60px;
+            opacity: 0.2;
+            bottom: 20px;
+            right: 40px;
+            animation: float 3s ease-in-out infinite 1.5s;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        h1 {
+            font-size: 3.5em;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            color: #34495e;
+            font-style: italic;
+        }
+
+        .content {
+            padding: 60px 50px;
+            line-height: 1.9;
+            color: #2c3e50;
+            font-size: 1.15em;
+        }
+
+        .content p {
+            margin-bottom: 25px;
+            text-align: justify;
+        }
+
+        .text-with-image {
+            display: grid;
+            grid-template-columns: 1fr 250px;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        .text-with-image.reverse {
+            grid-template-columns: 250px 1fr;
+        }
+
+        .text-with-image.reverse .pepe-image {
+            order: -1;
+        }
+
+        .pepe-image {
+            width: 100%;
+            max-width: 250px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease;
+            background: white;
+            padding: 15px;
+        }
+
+        .pepe-image:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+
+        .text-group {
+            flex: 1;
+        }
+
+        .highlight {
+            color: #d4af37;
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px;
+            background: linear-gradient(135deg, #e8f44d 0%, #d4e03f 100%);
+            font-size: 1.2em;
+            color: #2c3e50;
+            font-style: italic;
+        }
+
+        .paw-prints {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+            font-size: 30px;
+            opacity: 0.6;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5em;
+            }
+
+            .content {
+                padding: 40px 30px;
+                font-size: 1em;
+            }
+
+            .text-with-image,
+            .text-with-image.reverse {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .text-with-image.reverse .pepe-image {
+                order: 0;
+            }
+
+            .pepe-image {
+                max-width: 200px;
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Pepito</h1>
+            <p class="subtitle">Siempre en nuestros corazones</p>
+        </div>
+
+        <div class="content">
+            <div class="text-with-image">
+                <div class="text-group">
+                    <p><span class="highlight">Pepito de mi corazón</span>, hoy debemos despedirte de esta vida terrenal como la conocemos pero quedas en cada parte de nuestro ser. Eres parte de nosotros. Vives en nuestro hogar y cada corazón que tocaste e inspiraste.</p>
+                    <p>Pepito, gracias por permitirnos la fortuna de ser tus padres aunque ya fuera a la mitad de tu vida, estos 8 años que te tuvimos con nosotros fueron maravillosos, llenos de enseñanzas y aprendizajes.</p>
+                </div>
+                <img src="images/pepe1.png" alt="Pepito" class="pepe-image">
+            </div>
+
+            <div class="text-with-image reverse">
+                <div class="text-group">
+                    <p>Tu inocencia, ternura y a veces malgenio fueron reflejos de una sabiduría inmensa de la cual aprendimos para ser mejores personas.</p>
+                    <p>Pepito, nos enseñaste con tu vida que la adopción es el mejor camino para ser padres, no solo a nosotros sino a muchas personas más.</p>
+                    <p>Tu presencia llenó nuestro hogar de amor y aunque ahora no estás físicamente, tu legado seguirá siendo nuestra guía en nuestra familia.</p>
+                </div>
+                <img src="images/pepe2.png" alt="Pepito" class="pepe-image">
+            </div>
+
+            <div class="text-with-image">
+                <div class="text-group">
+                    <p>Pepito, tú me acompañaste a retomar el piano, y juntos disfrutamos de la música. Seguiré tocando cada canción dedicada a ti.</p>
+                    <p>Tu descanso es más que merecido y ahora en esta nueva etapa ya debes disfrutar y seguir tu voluntad divina. No te preocupes por nosotros, que aunque estemos tristes por tu presencia física, poco a poco nos iremos llenando de esa fortaleza que mostraste durante tu vida.</p>
+                    <p><span class="highlight">Te amaremos por siempre.</span></p>
+                </div>
+                <img src="images/pepe3.png" alt="Pepito" class="pepe-image">
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Con todo nuestro amor y gratitud</p>
+            <div class="paw-prints">🐾 🐾 🐾</div>
+        </div>
+    </div>
+</body>
+</html>
